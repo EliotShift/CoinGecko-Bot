@@ -1,4 +1,3 @@
-
 ```markdown
 # CoinGecko Dashboard Bot V1.0
 
@@ -65,7 +64,7 @@ python bot.py
 
 **The bot will display:**
 1.  **Summary Panel:** Global market cap and BTC dominance.
-2.  **Live Table:** A detailed table for each coin with current price, volume, and **price change since the last run**.
+2.  **Live Table:** A detailed table for each coin with current price, volume, and **price change since last run**.
 3.  **File Outputs:** A plain `.txt` report (for your blog) and a `.json` backup.
 
 ---
@@ -80,14 +79,4 @@ python bot.py
 ---
 
 **Made with ❤️ by [EliotShift](https://github.com/EliotShift)**
-```
-
----
-
-### After you save the file, go back to the terminal and run the git commands:
-
-```bash
-git add bot.py README.md requirements.txt config.json .gitignore
-git commit -m "Upgrade V1.0: Added Rich Dashboard, SQLite & Smart Comparisons"
-git push origin master
 ```
