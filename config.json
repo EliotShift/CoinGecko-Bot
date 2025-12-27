@@ -1,0 +1,13 @@
+{
+  "coins": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "cardano",
+    "ripple"
+  ],
+  "base_delay": 12,
+  "max_retries": 5,
+  "log_file": "logs/bot.log",
+  "output_file": "crypto_market_data.txt"
+}
