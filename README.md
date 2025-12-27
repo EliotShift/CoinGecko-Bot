@@ -7,13 +7,25 @@
 
 ## 🚀 Features
 
-| Feature | Description |
-| :--- | :--- |
-| **🎨 Rich UI** | Beautiful, colored tables rendered directly in your terminal using the `rich` library. |
-| **🧠 Local Database** | Uses `SQLite` to remember historical data from previous runs. |
-| **⚡ Multithreading** | Fetches multiple coins simultaneously for maximum speed. |
-| **🔍 Smart Comparison** | Automatically calculates price changes since the *last time* you ran the bot. |
-| **✅ Reliability** | Robust error handling with retry logic and detailed logging. |
+- 🎨 **[Rich UI](https://github.com/Textualize/rich)**
+  - Beautiful, colored tables rendered directly in your terminal using the `rich` library.
+  - No more boring text logs.
+
+- 🧠 **[Local Database](https://www.sqlite.org/index.html)**
+  - Uses `SQLite` to remember historical data from previous runs.
+  - Enables the "Since Last Run" feature.
+
+- ⚡ **Multithreading**
+  - Fetches multiple coins simultaneously for maximum speed.
+  - Don't wait for one coin to finish before getting the next.
+
+- 🔍 **Smart Comparison**
+  - Automatically calculates price changes since the *last time* you ran the bot.
+  - Get real insights (e.g., "Bitcoin is up $50 since yesterday").
+
+- ✅ **Reliability**
+  - Robust error handling with retry logic (Exponential Back-off).
+  - Detailed logs saved to `logs/bot.log` for debugging.
 
 ---
 
@@ -64,7 +76,7 @@ python bot.py
 
 **The bot will display:**
 1.  **Summary Panel:** Global market cap and BTC dominance.
-2.  **Live Table:** A detailed table for each coin with current price, volume, and **price change since last run**.
+2.  **Live Table:** A detailed table for each coin with current price, volume, and **price change since the last run**.
 3.  **File Outputs:** A plain `.txt` report (for your blog) and a `.json` backup.
 
 ---
