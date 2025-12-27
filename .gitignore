@@ -1,6 +1,10 @@
 __pycache__/
 *.py[cod]
+venv/
 logs/
 *.txt
+*.db
+crypto_market_data.json
+!.gitignore
 !README.md
-.env
+!config.json

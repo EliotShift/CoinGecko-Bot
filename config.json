@@ -3,11 +3,12 @@
     "bitcoin",
     "ethereum",
     "solana",
-    "cardano",
-    "ripple"
+    "ripple",
+    "cardano"
   ],
   "base_delay": 12,
   "max_retries": 5,
   "log_file": "logs/bot.log",
-  "output_file": "crypto_market_data.txt"
+  "output_file": "crypto_market_data.txt",
+  "include_global_data": true
 }
